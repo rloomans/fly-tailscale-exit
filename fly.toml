@@ -4,14 +4,14 @@
 #
 
 app = "tailwings"
-primary_region = "nrt"
+primary_region = "sin"
 kill_signal = "SIGINT"
 kill_timeout = "5s"
 
 # By default `fly deploy` builds the Dockerfile in this repo. To deploy the
 # prebuilt, signed image instead, uncomment:
-# [build]
-#   image = "ghcr.io/patte/fly-tailscale-exit:latest"   # or pin :<tailscale-version>, e.g. :1.98.4
+[build]
+  image = "ghcr.io/rloomans/fly-tailscale-exit:latest"   # or pin :<tailscale-version>, e.g. :1.98.4
 
 # Machine-level health check on the custom httpd port (9002). A top-level
 # [checks] block (rather than [[services.http_checks]]) lets us probe 9002
